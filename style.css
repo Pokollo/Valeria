@@ -1,0 +1,101 @@
+body{
+    background-color: #F1DC99;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    height: 100vh;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #9FDFE0;
+    border-radius: 20px;
+    border: 1px solid #91B472;
+    width: 500px;
+    height: 200px;
+    position: relative;
+}
+
+.botones{
+    position: relative;
+    width: 350px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+}
+.btn-si{
+    background-color: #6A951F;
+    width: 80px;
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    z-index: 10;
+    transition: all 0.2s ease; 
+}
+
+.btn-no{
+    background-color: #6A951F;
+    width: 80px;
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 1; 
+}
+
+.btn-cerrar{
+    background-color: #9FDFE0;
+    width: 80px;
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px;
+    border: none;
+}
+
+.btn-cerrar:hover{
+    background-color: aliceblue;
+}
+
+button:hover{
+    background-color: #91B472;
+}
+
+
+dialog{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: none;
+    border-radius: 12px;
+    padding: 24px;
+    max-height: 500px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    font-family: sans-serif;
+    background-color: #91B472;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
